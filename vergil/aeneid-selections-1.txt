@@ -247,4 +247,45 @@ Then the hero shares out the wine that good Acestes had poured into wine-jars
 on the shore of Sicily and had given to them when they departed,
 and he soothes their doleful breasts with these words:
 
+
+Aeneas encourages them by telling them
+that they have previously suffered worse misfortunes and
+that Troy's empire shall rise again.
+
+'O socii (neque enim ignari sumus ante malorum),
+o passi grauiora, dabit deus his quoque finem.
+uos et Scyllaeam rabiem penitusque sonantis 200
+accestis scopulos, uos et Cyclopia saxa
+experti: reuocate animos maestumque timorem
+mittite; forsan et haec olim meminisse iuuabit.
+per uarios casus, per tot discrimina rerum
+tendimus in Latium, sedes ubi fata quietas 205
+ostendunt; illic fas regna resurgere Troiae.
+durate, et uosmet rebus seruate secundis.'
+
+Talia uoce refert curisque ingentibus aeger
+spem uultu simulat, premit altum corde dolorem.
+illi se praedae accingunt dapibusque futuris: 210
+tergora diripiunt costis et uiscera nudant;
+pars in frusta secant ueribusque trementia figunt,
+litore aëna locant alii flammasque ministrant.
+
+'Comrades, - indeed we are not ignorant of the evils that came before -
+ who have suffered grievously, god will give an end to this as well.
+ You skimmed by both the rage of Scyllia and the echoing rocks deep inside,
+ and you survived the Cyclops' stones:
+ call your courage back and cast out grim dread.
+ Perhaps it will help to remember these former troubles.
+ Through changing fortunes, through so many hazards of affairs
+ we strive for Latium, where the fates show us tranquil homes;
+ There, by divine will, the kingdom of Troy will rise again.
+ Endure, and preserve your own selves for favorable affairs.'
+
+He speaks thus with his voice and, though pained with vast concerns,
+feigns hope on his face, he pushes his anguish down deep in his heart.
+They prepare themselves for the coming feast of prey:
+they tear hide from rib and lay the entrails bare;
+some chop up the meat and stick the quivering chunks on spits,
+while others set copper cauldrons on the shore and tend the fires.
+
 END
