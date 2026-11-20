@@ -337,5 +337,43 @@ cares in his heart, with her bright eyes brimming with tears:
  weighing fates against opposing fates;
  now the same fortune pursues men, driven by so many calamities.
  What end of toils do you give, great king?
- 
+
+
+Book 1 lines 257-271:
+
+'My promise...,' says Jupiter, '... is sure and unfailing,
+ for Aeneas shall rule in Latium!'
+
+'parce metu, Cytherea, manent immota tuorum
+fata tibi; cernes urbem et promissa Lauini
+moenia, sublimemque feres ad sidera caeli
+magnanimum Aenean; neque me sententia uertit. 260
+hic tibi (fabor enim, quando haec te cura remordet,
+longius et uoluens fatorum arcana mouebo)
+bellum ingens geret Italia populosque ferocis
+contundet moresque uiris et moenia ponet,
+tertia dum Latio regnantem uiderit aestas 265
+ternaque transierint Rutulis hiberna subactis.
+at puer Ascanius, cui nunc cognomen Iulo
+additur (Ilus erat, dum res stetit Ilia regno),
+triginta magnos uoluendis mensibus orbis
+imperio explebit, regnumque ab sede Lauini 270
+transferet, et Longam multa ui muniet Albam.
+
+'Refrain from fear, Venus, the fates of your people remain unchanged for you;
+ you'll see the city and the promised walls of Lavinium,
+ and you'll raise brave Aeneas on high to the stars of heaven;
+ nor has any purpose altered me.
+ He (for I will speak, since this concern gnaws at you,
+ and I'll unroll the mysteries of the fates, moving them further along)
+ will wage a great war for you in Italy and will quell fierce nations
+ and will set up customs and city walls for his men,
+ until the third summer has seen him ruling over Latium
+ and three winters have passed after the Rutuli are conquered.
+ But the boy Ascanius, to whom now is added the surname Iulus
+ (He was Ilus, while the matter stood firmly in the kingdom of Troy),
+ will complete thirty great circles in command through the turning months,
+ and will transfer the kingdom from the seat of Lavinum,
+ and will fortify Alba Longa with great power.
+
 END
